@@ -6,7 +6,7 @@ function Projects() {
 
   useEffect(() => {
     axios
-      .get("http://localhost:5000/api/projects")
+      .get("https://portfoliowebsite-ph29.onrender.com/api/projects")
       .then((response) => {
         setProjects(response.data);
       })
